@@ -19,8 +19,8 @@ Public Terms of Service and Privacy Policy for Discord bots operated by VxCore C
 
 Use the raw GitHub links after publishing the repository:
 
-- Terms of Service URL: https://raw.githubusercontent.com/YOUR_USERNAME/VxCore-Bot-Policies/main/TERMS_OF_SERVICE.md
-- Privacy Policy URL: https://raw.githubusercontent.com/YOUR_USERNAME/VxCore-Bot-Policies/main/PRIVACY_POLICY.md
+- Terms of Service URL: https://raw.githubusercontent.com/VeniiXx/VxCore-Bot-Policies/main/TERMS_OF_SERVICE.md
+- Privacy Policy URL: https://raw.githubusercontent.com/VeniiXx/VxCore-Bot-Policies/main/PRIVACY_POLICY.md
 
 Replace YOUR_USERNAME with your GitHub username or organization name.
 
